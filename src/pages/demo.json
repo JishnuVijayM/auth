@@ -1,0 +1,135 @@
+{
+  "_id": "u1234567890",
+  "name": {
+    "first": "John",
+    "last": "Doe",
+    "middle": "A"
+  },
+  "username": "john_doe99",
+  "email": "john.doe@example.com",
+  "phone": "+1-234-567-8900",
+  "dob": "1990-01-15",
+  "gender": "male",
+  "status": "active",
+  "createdAt": "2023-03-25T10:45:00Z",
+  "updatedAt": "2024-12-12T18:30:00Z",
+  "address": {
+    "home": {
+      "line1": "123 Main St",
+      "line2": "Apt 4B",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    },
+    "office": {
+      "line1": "456 Corporate Blvd",
+      "line2": "Suite 500",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10018",
+      "country": "USA"
+    }
+  },
+  "roles": ["user", "editor"],
+  "preferences": {
+    "language": "en",
+    "notifications": {
+      "email": true,
+      "sms": false,
+      "push": true
+    },
+    "theme": "dark"
+  },
+  "orders": [
+    {
+      "orderId": "ORD1001",
+      "date": "2024-06-12T14:12:00Z",
+      "status": "shipped",
+      "total": 129.99,
+      "items": [
+        {
+          "productId": "P100",
+          "name": "Wireless Mouse",
+          "quantity": 2,
+          "price": 24.99
+        },
+        {
+          "productId": "P101",
+          "name": "Keyboard",
+          "quantity": 1,
+          "price": 79.99
+        }
+      ],
+      "shippingAddress": {
+        "line1": "123 Main St",
+        "city": "New York",
+        "state": "NY",
+        "zip": "10001"
+      }
+    },
+    {
+      "orderId": "ORD1002",
+      "date": "2024-07-01T09:00:00Z",
+      "status": "delivered",
+      "total": 59.5,
+      "items": [
+        {
+          "productId": "P102",
+          "name": "USB-C Cable",
+          "quantity": 3,
+          "price": 19.5
+        }
+      ]
+    }
+  ],
+  "paymentMethods": [
+    {
+      "type": "credit_card",
+      "provider": "Visa",
+      "cardNumberMasked": "**** **** **** 1234",
+      "expiry": "12/26"
+    },
+    {
+      "type": "paypal",
+      "email": "paypal.john@example.com"
+    }
+  ],
+  "activityLogs": [
+    {
+      "timestamp": "2025-07-12T08:30:00Z",
+      "action": "login",
+      "ip": "192.168.1.12",
+      "device": "Chrome on Windows"
+    },
+    {
+      "timestamp": "2025-07-11T19:15:00Z",
+      "action": "updated profile",
+      "ip": "192.168.1.15"
+    },
+    {
+      "timestamp": "2025-07-10T11:00:00Z",
+      "action": "added payment method",
+      "ip": "192.168.1.19"
+    }
+  ],
+  "security": {
+    "2faEnabled": true,
+    "loginAttempts": 1,
+    "lastPasswordChange": "2024-11-01T12:00:00Z"
+  },
+  "wishlist": [
+    {
+      "productId": "P200",
+      "name": "Smartwatch",
+      "price": 199.99,
+      "addedAt": "2025-07-01T16:00:00Z"
+    },
+    {
+      "productId": "P201",
+      "name": "Bluetooth Headphones",
+      "price": 89.99,
+      "addedAt": "2025-07-10T13:00:00Z"
+    }
+  ]
+}
